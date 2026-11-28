@@ -1,0 +1,27 @@
+# dependencies
+/node_modules/
+/.pnpm-store/
+
+# Next.js
+/.next/
+/out/
+
+# tests
+/coverage/
+/playwright-report/
+/test-results/
+
+# local configuration
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# transient scan data
+/.scan-tmp/
+
+# editors and OS
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
