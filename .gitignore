@@ -21,6 +21,7 @@
 /.scan-tmp/
 
 # editors and OS
+/AGENTS.md
 .DS_Store
 Thumbs.db
 *.log
