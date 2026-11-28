@@ -77,6 +77,8 @@
 | `pnpm test:e2e:windows` | **passed** | 2 项 Chromium E2E 通过，测试服务正常回收 |
 | `pnpm audit --prod` | **passed** | 未发现已知生产依赖漏洞 |
 | 真实公开仓库扫描 | **passed** | `octocat/Hello-World` 扫描完成，环境密钥未出现在响应中 |
+| GitHub 公开交付 | **passed** | `main` 已推送到 `https://github.com/1261hsjsnD/git-onboarding-check`，远端与本地提交一致 |
+| GitHub Actions | **passed** | `verify` 与 `e2e` 均通过，覆盖依赖安装、Lint、类型检查、覆盖率、生产构建和 Chromium E2E |
 | 百炼真实模型调用 | **unable to verify** | 缺少任务模型配置，没有猜测型号或发起可能计费的调用 |
 | Docker 构建 | **unable to verify** | Docker daemon 不可用 |
 

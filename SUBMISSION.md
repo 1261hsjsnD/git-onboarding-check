@@ -84,5 +84,5 @@ pnpm test:e2e:windows
 
 1. 公开仓库地址为 `https://github.com/1261hsjsnD/git-onboarding-check`。
 2. 本地 `main` 分支已推送到 `origin/main`。
-3. 从干净目录 clone 仓库并执行 `pnpm install --frozen-lockfile` 与 `pnpm check`。
+3. GitHub Actions 已从干净 checkout 完成依赖安装、Lint、类型检查、覆盖率、生产构建和 Chromium E2E。
 4. 最终提交消息中直接粘贴完整 GitHub 仓库地址。
